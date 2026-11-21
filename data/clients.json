@@ -10,6 +10,16 @@
     "downloadUrl": "https://client.kirka.io/"
   },
   {
+    "name": "Celeste Client",
+    "owner": "imnotkoolkid",
+    "icon": "https://raw.githubusercontent.com/imnotkoolkid/celeste-client/refs/heads/main/src/assets/img/icon.png",
+    "description": "#1 most performant kirka client",
+    "platforms": ["Windows", "macOS", "Linux"],
+    "source": "open source",
+    "development": "active",
+    "downloadUrl": "https://github.com/imnotkoolkid/celeste-client/releases"
+  },
+  {
     "name": "Dawn Client",
     "owner": "zVipexx",
     "icon": "https://raw.githubusercontent.com/zVipexx/dawn-client/refs/heads/main/src/assets/img/icon.png",
@@ -18,16 +28,6 @@
     "source": "open source",
     "development": "inactive",
     "downloadUrl": "https://github.com/zVipexx/dawn-client/releases"
-  },
-  {
-    "name": "Celeste Client",
-    "owner": "imnotkoolkid",
-    "icon": "https://raw.githubusercontent.com/imnotkoolkid/celeste-client/refs/heads/main/src/assets/img/icon.png",
-    "description": "a performance first minimal client",
-    "platforms": ["Windows", "macOS", "Linux"],
-    "source": "open source",
-    "development": "active",
-    "downloadUrl": "https://github.com/imnotkoolkid/celeste-client/releases"
   },
    {
     "name": "Helium Client",
